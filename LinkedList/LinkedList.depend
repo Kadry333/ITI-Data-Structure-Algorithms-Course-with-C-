@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1767041051 source:d:\kareem\iti ds\linkedlist\main.cpp
+	<iostream>
+	<windows.h>
+	<conio.h>
+
